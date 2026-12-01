@@ -110,4 +110,4 @@ MIT License. Feel free to fork and build on top of it. Contributions welcome!
 
 ## 🙋‍♂️ Author
 
-Made with ❤️ by [Yash Solanki](https://github.com/yxshhx)
+Made with ❤️ by [Diya Chunara](https://github.com/diyaachunara)
